@@ -8,8 +8,8 @@
         "6758.T": {
           "shares": 164.26089074800768,
           "peak_close": 4509.0,
-          "last_price_dkk": 185.44938638532693,
-          "last_quote_date": "2026-12-01"
+          "last_price_dkk": 185.3816815849855,
+          "last_quote_date": "2026-12-02"
         },
         "NESN.SW": {
           "shares": 42.49262973943815,
@@ -26,25 +26,25 @@
         "V": {
           "shares": 10.628137876881553,
           "peak_close": 431.7900085449219,
-          "last_price_dkk": 2965.006910344455,
+          "last_price_dkk": 2974.0709004223463,
           "last_quote_date": "2026-12-02"
         },
         "SAP": {
           "shares": 18.894269247229193,
           "peak_close": 237.4199981689453,
-          "last_price_dkk": 1407.6554924388765,
+          "last_price_dkk": 1410.7112597455562,
           "last_quote_date": "2026-12-02"
         },
         "AAPL": {
           "shares": 12.789016405895557,
           "peak_close": 358.5400085449219,
-          "last_price_dkk": 2412.2996614029107,
+          "last_price_dkk": 2409.8964561174216,
           "last_quote_date": "2026-12-02"
         },
         "MSFT": {
           "shares": 8.224959203949478,
           "peak_close": 545.1799926757812,
-          "last_price_dkk": 3258.218282250571,
+          "last_price_dkk": 3272.2953065837355,
           "last_quote_date": "2026-12-02"
         },
         "MAERSK-B.CO": {
@@ -56,13 +56,13 @@
         "AMZN": {
           "shares": 16.669512381881248,
           "peak_close": 267.739990234375,
-          "last_price_dkk": 1798.4439562444895,
+          "last_price_dkk": 1802.3237035984785,
           "last_quote_date": "2026-12-02"
         },
         "COST": {
           "shares": 3.278883981200819,
           "peak_close": 1102.1500244140625,
-          "last_price_dkk": 7492.81603844458,
+          "last_price_dkk": 7486.781620987225,
           "last_quote_date": "2026-12-02"
         }
       },
@@ -289,12 +289,12 @@
         },
         {
           "market_date": "2026-12-02",
-          "equity_dkk": 292091.95
+          "equity_dkk": 292364.83
         }
       ],
       "migration_reference_utc": "2026-11-08T21:29:33.698249+00:00",
       "last_signal_dates": {
-        "6758.T": "2026-12-01",
+        "6758.T": "2026-12-02",
         "NESN.SW": "2026-12-02",
         "NOVN.SW": "2026-12-02",
         "V": "2026-12-02",
@@ -315,8 +315,8 @@
         "6758.T": {
           "shares": 164.26089074800768,
           "peak_close": 4509.0,
-          "last_price_dkk": 185.44938638532693,
-          "last_quote_date": "2026-12-01"
+          "last_price_dkk": 185.3816815849855,
+          "last_quote_date": "2026-12-02"
         },
         "NESN.SW": {
           "shares": 42.49262973943815,
@@ -333,25 +333,25 @@
         "V": {
           "shares": 10.628137876881553,
           "peak_close": 431.7900085449219,
-          "last_price_dkk": 2965.006910344455,
+          "last_price_dkk": 2974.0709004223463,
           "last_quote_date": "2026-12-02"
         },
         "SAP": {
           "shares": 18.894269247229193,
           "peak_close": 237.4199981689453,
-          "last_price_dkk": 1407.6554924388765,
+          "last_price_dkk": 1410.7112597455562,
           "last_quote_date": "2026-12-02"
         },
         "AAPL": {
           "shares": 12.789016405895557,
           "peak_close": 358.5400085449219,
-          "last_price_dkk": 2412.2996614029107,
+          "last_price_dkk": 2409.8964561174216,
           "last_quote_date": "2026-12-02"
         },
         "MSFT": {
           "shares": 8.224959203949478,
           "peak_close": 545.1799926757812,
-          "last_price_dkk": 3258.218282250571,
+          "last_price_dkk": 3272.2953065837355,
           "last_quote_date": "2026-12-02"
         },
         "MAERSK-B.CO": {
@@ -363,13 +363,13 @@
         "AMZN": {
           "shares": 16.669512381881248,
           "peak_close": 267.739990234375,
-          "last_price_dkk": 1798.4439562444895,
+          "last_price_dkk": 1802.3237035984785,
           "last_quote_date": "2026-12-02"
         },
         "COST": {
           "shares": 3.278883981200819,
           "peak_close": 1102.1500244140625,
-          "last_price_dkk": 7492.81603844458,
+          "last_price_dkk": 7486.781620987225,
           "last_quote_date": "2026-12-02"
         }
       },
@@ -596,12 +596,12 @@
         },
         {
           "market_date": "2026-12-02",
-          "equity_dkk": 292091.95
+          "equity_dkk": 292364.83
         }
       ],
       "migration_reference_utc": "2026-11-08T21:29:33.698249+00:00",
       "last_signal_dates": {
-        "6758.T": "2026-12-01",
+        "6758.T": "2026-12-02",
         "NESN.SW": "2026-12-02",
         "NOVN.SW": "2026-12-02",
         "V": "2026-12-02",
