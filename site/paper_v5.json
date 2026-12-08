@@ -1,6 +1,6 @@
 {
   "version": "5.1",
-  "generated_utc": "2026-12-08T08:19:37.711334+00:00",
+  "generated_utc": "2026-12-08T11:58:34.711404+00:00",
   "currency": "DKK",
   "simulation_only": true,
   "execution": "Signals from latest observed close; paper fills at later observed close, never broker orders",
@@ -41,8 +41,8 @@
   "strategies": {
     "stop20": {
       "name": "20% trailing stop",
-      "equity_dkk": 291711.85,
-      "return_pct": -2.76,
+      "equity_dkk": 291450.23,
+      "return_pct": -2.85,
       "cash_dkk": 0.0,
       "holdings": [
         {
@@ -72,7 +72,7 @@
         {
           "ticker": "MAERSK-B.CO",
           "shares": 1.500851,
-          "value_dkk": 32553.47,
+          "value_dkk": 32328.34,
           "quote_date": "2026-12-08"
         },
         {
@@ -84,13 +84,13 @@
         {
           "ticker": "NESN.SW",
           "shares": 42.49263,
-          "value_dkk": 30138.77,
+          "value_dkk": 30142.21,
           "quote_date": "2026-12-08"
         },
         {
           "ticker": "NOVN.SW",
           "shares": 27.417638,
-          "value_dkk": 29603.43,
+          "value_dkk": 29563.5,
           "quote_date": "2026-12-08"
         },
         {
@@ -398,15 +398,15 @@
         },
         {
           "market_date": "2026-12-08",
-          "equity_dkk": 291711.85
+          "equity_dkk": 291450.23
         }
       ],
       "stale_holdings": []
     },
     "no_stop": {
       "name": "Ingen trailing stop",
-      "equity_dkk": 291711.85,
-      "return_pct": -2.76,
+      "equity_dkk": 291450.23,
+      "return_pct": -2.85,
       "cash_dkk": 0.0,
       "holdings": [
         {
@@ -436,7 +436,7 @@
         {
           "ticker": "MAERSK-B.CO",
           "shares": 1.500851,
-          "value_dkk": 32553.47,
+          "value_dkk": 32328.34,
           "quote_date": "2026-12-08"
         },
         {
@@ -448,13 +448,13 @@
         {
           "ticker": "NESN.SW",
           "shares": 42.49263,
-          "value_dkk": 30138.77,
+          "value_dkk": 30142.21,
           "quote_date": "2026-12-08"
         },
         {
           "ticker": "NOVN.SW",
           "shares": 27.417638,
-          "value_dkk": 29603.43,
+          "value_dkk": 29563.5,
           "quote_date": "2026-12-08"
         },
         {
@@ -762,7 +762,7 @@
         },
         {
           "market_date": "2026-12-08",
-          "equity_dkk": 291711.85
+          "equity_dkk": 291450.23
         }
       ],
       "stale_holdings": []
