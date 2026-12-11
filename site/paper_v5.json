@@ -1,25 +1,25 @@
 {
   "version": "5.1",
-  "generated_utc": "2026-12-11T12:09:19.172261+00:00",
+  "generated_utc": "2026-12-11T16:41:22.345368+00:00",
   "currency": "DKK",
   "simulation_only": true,
   "execution": "Signals from latest observed close; paper fills at later observed close, never broker orders",
   "cost_round_trip_pct": 0.4,
   "missing_tickers": {},
   "quote_dates": {
-    "AAPL": "2026-12-10",
-    "MSFT": "2026-12-10",
-    "NVDA": "2026-12-10",
-    "AMZN": "2026-12-10",
-    "GOOGL": "2026-12-10",
-    "META": "2026-12-10",
-    "JPM": "2026-12-10",
-    "V": "2026-12-10",
-    "COST": "2026-12-10",
-    "UNH": "2026-12-10",
-    "NVO": "2026-12-10",
-    "ASML": "2026-12-10",
-    "SAP": "2026-12-10",
+    "AAPL": "2026-12-11",
+    "MSFT": "2026-12-11",
+    "NVDA": "2026-12-11",
+    "AMZN": "2026-12-11",
+    "GOOGL": "2026-12-11",
+    "META": "2026-12-11",
+    "JPM": "2026-12-11",
+    "V": "2026-12-11",
+    "COST": "2026-12-11",
+    "UNH": "2026-12-11",
+    "NVO": "2026-12-11",
+    "ASML": "2026-12-11",
+    "SAP": "2026-12-11",
     "SIE.DE": "2026-12-11",
     "AIR.PA": "2026-12-11",
     "MC.PA": "2026-12-11",
@@ -29,89 +29,96 @@
     "ORSTED.CO": "2026-12-11",
     "NESN.SW": "2026-12-11",
     "NOVN.SW": "2026-12-11",
-    "7203.T": "2026-12-11",
-    "6758.T": "2026-12-11",
-    "9984.T": "2026-12-11",
-    "005930.KS": "2026-12-11",
-    "000660.KS": "2026-12-11",
+    "7203.T": "2026-12-10",
+    "6758.T": "2026-12-10",
+    "9984.T": "2026-12-10",
+    "005930.KS": "2026-12-10",
+    "000660.KS": "2026-12-10",
     "BHP.AX": "2026-12-11",
     "RIO.L": "2026-12-11",
-    "TSM": "2026-12-10"
+    "TSM": "2026-12-11"
   },
   "strategies": {
     "stop20": {
       "name": "20% trailing stop",
-      "equity_dkk": 284147.22,
-      "return_pct": -5.28,
+      "equity_dkk": 283773.78,
+      "return_pct": -5.41,
       "cash_dkk": 0.0,
       "holdings": [
         {
           "ticker": "6758.T",
           "shares": 164.260891,
-          "value_dkk": 28623.81,
-          "quote_date": "2026-12-11"
+          "value_dkk": 28942.65,
+          "quote_date": "2026-12-10"
         },
         {
           "ticker": "AAPL",
           "shares": 12.789016,
-          "value_dkk": 30030.62,
-          "quote_date": "2026-12-10"
+          "value_dkk": 29860.09,
+          "quote_date": "2026-12-11"
         },
         {
           "ticker": "AMZN",
           "shares": 16.669512,
-          "value_dkk": 28648.2,
-          "quote_date": "2026-12-10"
+          "value_dkk": 29113.64,
+          "quote_date": "2026-12-11"
         },
         {
           "ticker": "COST",
           "shares": 3.278884,
-          "value_dkk": 24045.79,
-          "quote_date": "2026-12-10"
+          "value_dkk": 23858.27,
+          "quote_date": "2026-12-11"
         },
         {
           "ticker": "MAERSK-B.CO",
           "shares": 1.500851,
-          "value_dkk": 31818.05,
+          "value_dkk": 31232.72,
           "quote_date": "2026-12-11"
         },
         {
           "ticker": "MSFT",
           "shares": 8.224959,
-          "value_dkk": 24979.77,
-          "quote_date": "2026-12-10"
+          "value_dkk": 24908.37,
+          "quote_date": "2026-12-11"
         },
         {
           "ticker": "NESN.SW",
           "shares": 42.49263,
-          "value_dkk": 29683.75,
+          "value_dkk": 29731.58,
           "quote_date": "2026-12-11"
         },
         {
           "ticker": "NOVN.SW",
           "shares": 27.417638,
-          "value_dkk": 28954.26,
+          "value_dkk": 28989.53,
           "quote_date": "2026-12-11"
         },
         {
           "ticker": "SAP",
           "shares": 18.894269,
-          "value_dkk": 25895.21,
-          "quote_date": "2026-12-10"
+          "value_dkk": 25592.95,
+          "quote_date": "2026-12-11"
         },
         {
           "ticker": "V",
           "shares": 10.628138,
-          "value_dkk": 31467.77,
-          "quote_date": "2026-12-10"
+          "value_dkk": 31543.98,
+          "quote_date": "2026-12-11"
         }
       ],
-      "new_signals": [],
+      "new_signals": [
+        {
+          "ticker": "MSFT",
+          "action": "SELL",
+          "reason": "SMA200",
+          "signal_market_date": "2026-12-11"
+        }
+      ],
       "hold_signals": [
         {
           "ticker": "6758.T",
           "action": "HOLD",
-          "signal_market_date": "2026-12-11"
+          "signal_market_date": "2026-12-10"
         },
         {
           "ticker": "NESN.SW",
@@ -126,22 +133,17 @@
         {
           "ticker": "V",
           "action": "HOLD",
-          "signal_market_date": "2026-12-10"
+          "signal_market_date": "2026-12-11"
         },
         {
           "ticker": "SAP",
           "action": "HOLD",
-          "signal_market_date": "2026-12-10"
+          "signal_market_date": "2026-12-11"
         },
         {
           "ticker": "AAPL",
           "action": "HOLD",
-          "signal_market_date": "2026-12-10"
-        },
-        {
-          "ticker": "MSFT",
-          "action": "HOLD",
-          "signal_market_date": "2026-12-10"
+          "signal_market_date": "2026-12-11"
         },
         {
           "ticker": "MAERSK-B.CO",
@@ -151,15 +153,23 @@
         {
           "ticker": "AMZN",
           "action": "HOLD",
-          "signal_market_date": "2026-12-10"
+          "signal_market_date": "2026-12-11"
         },
         {
           "ticker": "COST",
           "action": "HOLD",
-          "signal_market_date": "2026-12-10"
+          "signal_market_date": "2026-12-11"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "ticker": "MSFT",
+          "action": "SELL",
+          "reason": "SMA200",
+          "signal_market_date": "2026-12-11",
+          "created_utc": "2026-12-11T16:41:22.345368+00:00"
+        }
+      ],
       "recent_paper_fills": [
         {
           "scan_utc": "2026-11-10T01:21:26.755455+00:00",
@@ -410,84 +420,91 @@
         },
         {
           "market_date": "2026-12-11",
-          "equity_dkk": 284147.22
+          "equity_dkk": 283773.78
         }
       ],
       "stale_holdings": []
     },
     "no_stop": {
       "name": "Ingen trailing stop",
-      "equity_dkk": 284147.22,
-      "return_pct": -5.28,
+      "equity_dkk": 283773.78,
+      "return_pct": -5.41,
       "cash_dkk": 0.0,
       "holdings": [
         {
           "ticker": "6758.T",
           "shares": 164.260891,
-          "value_dkk": 28623.81,
-          "quote_date": "2026-12-11"
+          "value_dkk": 28942.65,
+          "quote_date": "2026-12-10"
         },
         {
           "ticker": "AAPL",
           "shares": 12.789016,
-          "value_dkk": 30030.62,
-          "quote_date": "2026-12-10"
+          "value_dkk": 29860.09,
+          "quote_date": "2026-12-11"
         },
         {
           "ticker": "AMZN",
           "shares": 16.669512,
-          "value_dkk": 28648.2,
-          "quote_date": "2026-12-10"
+          "value_dkk": 29113.64,
+          "quote_date": "2026-12-11"
         },
         {
           "ticker": "COST",
           "shares": 3.278884,
-          "value_dkk": 24045.79,
-          "quote_date": "2026-12-10"
+          "value_dkk": 23858.27,
+          "quote_date": "2026-12-11"
         },
         {
           "ticker": "MAERSK-B.CO",
           "shares": 1.500851,
-          "value_dkk": 31818.05,
+          "value_dkk": 31232.72,
           "quote_date": "2026-12-11"
         },
         {
           "ticker": "MSFT",
           "shares": 8.224959,
-          "value_dkk": 24979.77,
-          "quote_date": "2026-12-10"
+          "value_dkk": 24908.37,
+          "quote_date": "2026-12-11"
         },
         {
           "ticker": "NESN.SW",
           "shares": 42.49263,
-          "value_dkk": 29683.75,
+          "value_dkk": 29731.58,
           "quote_date": "2026-12-11"
         },
         {
           "ticker": "NOVN.SW",
           "shares": 27.417638,
-          "value_dkk": 28954.26,
+          "value_dkk": 28989.53,
           "quote_date": "2026-12-11"
         },
         {
           "ticker": "SAP",
           "shares": 18.894269,
-          "value_dkk": 25895.21,
-          "quote_date": "2026-12-10"
+          "value_dkk": 25592.95,
+          "quote_date": "2026-12-11"
         },
         {
           "ticker": "V",
           "shares": 10.628138,
-          "value_dkk": 31467.77,
-          "quote_date": "2026-12-10"
+          "value_dkk": 31543.98,
+          "quote_date": "2026-12-11"
         }
       ],
-      "new_signals": [],
+      "new_signals": [
+        {
+          "ticker": "MSFT",
+          "action": "SELL",
+          "reason": "SMA200",
+          "signal_market_date": "2026-12-11"
+        }
+      ],
       "hold_signals": [
         {
           "ticker": "6758.T",
           "action": "HOLD",
-          "signal_market_date": "2026-12-11"
+          "signal_market_date": "2026-12-10"
         },
         {
           "ticker": "NESN.SW",
@@ -502,22 +519,17 @@
         {
           "ticker": "V",
           "action": "HOLD",
-          "signal_market_date": "2026-12-10"
+          "signal_market_date": "2026-12-11"
         },
         {
           "ticker": "SAP",
           "action": "HOLD",
-          "signal_market_date": "2026-12-10"
+          "signal_market_date": "2026-12-11"
         },
         {
           "ticker": "AAPL",
           "action": "HOLD",
-          "signal_market_date": "2026-12-10"
-        },
-        {
-          "ticker": "MSFT",
-          "action": "HOLD",
-          "signal_market_date": "2026-12-10"
+          "signal_market_date": "2026-12-11"
         },
         {
           "ticker": "MAERSK-B.CO",
@@ -527,15 +539,23 @@
         {
           "ticker": "AMZN",
           "action": "HOLD",
-          "signal_market_date": "2026-12-10"
+          "signal_market_date": "2026-12-11"
         },
         {
           "ticker": "COST",
           "action": "HOLD",
-          "signal_market_date": "2026-12-10"
+          "signal_market_date": "2026-12-11"
         }
       ],
-      "pending": [],
+      "pending": [
+        {
+          "ticker": "MSFT",
+          "action": "SELL",
+          "reason": "SMA200",
+          "signal_market_date": "2026-12-11",
+          "created_utc": "2026-12-11T16:41:22.345368+00:00"
+        }
+      ],
       "recent_paper_fills": [
         {
           "scan_utc": "2026-11-10T01:21:26.755455+00:00",
@@ -786,7 +806,7 @@
         },
         {
           "market_date": "2026-12-11",
-          "equity_dkk": 284147.22
+          "equity_dkk": 283773.78
         }
       ],
       "stale_holdings": []
