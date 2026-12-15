@@ -26,19 +26,19 @@
         "V": {
           "shares": 10.628137876881553,
           "peak_close": 439.7200012207031,
-          "last_price_dkk": 2929.4429104056617,
+          "last_price_dkk": 2898.605126542883,
           "last_quote_date": "2026-12-15"
         },
         "SAP": {
           "shares": 18.894269247229193,
           "peak_close": 237.4199981689453,
-          "last_price_dkk": 1368.70872212814,
+          "last_price_dkk": 1360.3929592033965,
           "last_quote_date": "2026-12-15"
         },
         "AAPL": {
           "shares": 12.789016405895557,
           "peak_close": 358.5400085449219,
-          "last_price_dkk": 2285.7665063907334,
+          "last_price_dkk": 2286.009075470618,
           "last_quote_date": "2026-12-15"
         },
         "MAERSK-B.CO": {
@@ -50,13 +50,13 @@
         "AMZN": {
           "shares": 16.669512381881248,
           "peak_close": 267.739990234375,
-          "last_price_dkk": 1765.0251483197935,
+          "last_price_dkk": 1755.4620685396367,
           "last_quote_date": "2026-12-15"
         },
         "COST": {
           "shares": 3.278883981200819,
           "peak_close": 1105.0400390625,
-          "last_price_dkk": 7081.47924043308,
+          "last_price_dkk": 7063.946592657361,
           "last_quote_date": "2026-12-15"
         }
       },
@@ -67,6 +67,13 @@
           "reason": "ENTRY_SIGNAL",
           "signal_market_date": "2026-12-15",
           "created_utc": "2026-12-15T16:52:46.305196+00:00"
+        },
+        {
+          "ticker": "7203.T",
+          "action": "BUY",
+          "reason": "ENTRY_SIGNAL",
+          "signal_market_date": "2026-12-14",
+          "created_utc": "2026-12-15T20:31:34.178003+00:00"
         }
       ],
       "fills": [
@@ -336,7 +343,7 @@
         },
         {
           "market_date": "2026-12-15",
-          "equity_dkk": 281743.67
+          "equity_dkk": 281045.0
         }
       ],
       "migration_reference_utc": "2026-11-08T21:29:33.698249+00:00",
@@ -352,7 +359,7 @@
         "META": "2026-12-15",
         "UNH": "2026-11-18",
         "AMZN": "2026-12-15",
-        "7203.T": "2026-11-20",
+        "7203.T": "2026-12-14",
         "COST": "2026-12-15"
       }
     },
@@ -380,19 +387,19 @@
         "V": {
           "shares": 10.628137876881553,
           "peak_close": 439.7200012207031,
-          "last_price_dkk": 2929.4429104056617,
+          "last_price_dkk": 2898.605126542883,
           "last_quote_date": "2026-12-15"
         },
         "SAP": {
           "shares": 18.894269247229193,
           "peak_close": 237.4199981689453,
-          "last_price_dkk": 1368.70872212814,
+          "last_price_dkk": 1360.3929592033965,
           "last_quote_date": "2026-12-15"
         },
         "AAPL": {
           "shares": 12.789016405895557,
           "peak_close": 358.5400085449219,
-          "last_price_dkk": 2285.7665063907334,
+          "last_price_dkk": 2286.009075470618,
           "last_quote_date": "2026-12-15"
         },
         "MAERSK-B.CO": {
@@ -404,13 +411,13 @@
         "AMZN": {
           "shares": 16.669512381881248,
           "peak_close": 267.739990234375,
-          "last_price_dkk": 1765.0251483197935,
+          "last_price_dkk": 1755.4620685396367,
           "last_quote_date": "2026-12-15"
         },
         "COST": {
           "shares": 3.278883981200819,
           "peak_close": 1105.0400390625,
-          "last_price_dkk": 7081.47924043308,
+          "last_price_dkk": 7063.946592657361,
           "last_quote_date": "2026-12-15"
         }
       },
@@ -421,6 +428,13 @@
           "reason": "ENTRY_SIGNAL",
           "signal_market_date": "2026-12-15",
           "created_utc": "2026-12-15T16:52:46.305196+00:00"
+        },
+        {
+          "ticker": "7203.T",
+          "action": "BUY",
+          "reason": "ENTRY_SIGNAL",
+          "signal_market_date": "2026-12-14",
+          "created_utc": "2026-12-15T20:31:34.178003+00:00"
         }
       ],
       "fills": [
@@ -690,7 +704,7 @@
         },
         {
           "market_date": "2026-12-15",
-          "equity_dkk": 281743.67
+          "equity_dkk": 281045.0
         }
       ],
       "migration_reference_utc": "2026-11-08T21:29:33.698249+00:00",
@@ -706,7 +720,7 @@
         "META": "2026-12-15",
         "UNH": "2026-11-18",
         "AMZN": "2026-12-15",
-        "7203.T": "2026-11-20",
+        "7203.T": "2026-12-14",
         "COST": "2026-12-15"
       }
     }

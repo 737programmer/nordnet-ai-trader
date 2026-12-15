@@ -1,6 +1,6 @@
 {
   "version": "5.1",
-  "generated_utc": "2026-12-15T16:52:46.305196+00:00",
+  "generated_utc": "2026-12-15T20:31:34.178003+00:00",
   "currency": "DKK",
   "simulation_only": true,
   "execution": "Signals from latest observed close; paper fills at later observed close, never broker orders",
@@ -41,8 +41,8 @@
   "strategies": {
     "stop20": {
       "name": "20% trailing stop",
-      "equity_dkk": 281743.67,
-      "return_pct": -6.09,
+      "equity_dkk": 281045.0,
+      "return_pct": -6.32,
       "cash_dkk": 24228.1,
       "holdings": [
         {
@@ -54,19 +54,19 @@
         {
           "ticker": "AAPL",
           "shares": 12.789016,
-          "value_dkk": 29232.71,
+          "value_dkk": 29235.81,
           "quote_date": "2026-12-15"
         },
         {
           "ticker": "AMZN",
           "shares": 16.669512,
-          "value_dkk": 29422.11,
+          "value_dkk": 29262.7,
           "quote_date": "2026-12-15"
         },
         {
           "ticker": "COST",
           "shares": 3.278884,
-          "value_dkk": 23219.35,
+          "value_dkk": 23161.86,
           "quote_date": "2026-12-15"
         },
         {
@@ -90,22 +90,22 @@
         {
           "ticker": "SAP",
           "shares": 18.894269,
-          "value_dkk": 25860.75,
+          "value_dkk": 25703.63,
           "quote_date": "2026-12-15"
         },
         {
           "ticker": "V",
           "shares": 10.628138,
-          "value_dkk": 31134.52,
+          "value_dkk": 30806.77,
           "quote_date": "2026-12-15"
         }
       ],
       "new_signals": [
         {
-          "ticker": "META",
+          "ticker": "7203.T",
           "action": "BUY",
           "reason": "ENTRY_SIGNAL",
-          "signal_market_date": "2026-12-15"
+          "signal_market_date": "2026-12-14"
         }
       ],
       "hold_signals": [
@@ -162,6 +162,13 @@
           "reason": "ENTRY_SIGNAL",
           "signal_market_date": "2026-12-15",
           "created_utc": "2026-12-15T16:52:46.305196+00:00"
+        },
+        {
+          "ticker": "7203.T",
+          "action": "BUY",
+          "reason": "ENTRY_SIGNAL",
+          "signal_market_date": "2026-12-14",
+          "created_utc": "2026-12-15T20:31:34.178003+00:00"
         }
       ],
       "recent_paper_fills": [
@@ -431,15 +438,15 @@
         },
         {
           "market_date": "2026-12-15",
-          "equity_dkk": 281743.67
+          "equity_dkk": 281045.0
         }
       ],
       "stale_holdings": []
     },
     "no_stop": {
       "name": "Ingen trailing stop",
-      "equity_dkk": 281743.67,
-      "return_pct": -6.09,
+      "equity_dkk": 281045.0,
+      "return_pct": -6.32,
       "cash_dkk": 24228.1,
       "holdings": [
         {
@@ -451,19 +458,19 @@
         {
           "ticker": "AAPL",
           "shares": 12.789016,
-          "value_dkk": 29232.71,
+          "value_dkk": 29235.81,
           "quote_date": "2026-12-15"
         },
         {
           "ticker": "AMZN",
           "shares": 16.669512,
-          "value_dkk": 29422.11,
+          "value_dkk": 29262.7,
           "quote_date": "2026-12-15"
         },
         {
           "ticker": "COST",
           "shares": 3.278884,
-          "value_dkk": 23219.35,
+          "value_dkk": 23161.86,
           "quote_date": "2026-12-15"
         },
         {
@@ -487,22 +494,22 @@
         {
           "ticker": "SAP",
           "shares": 18.894269,
-          "value_dkk": 25860.75,
+          "value_dkk": 25703.63,
           "quote_date": "2026-12-15"
         },
         {
           "ticker": "V",
           "shares": 10.628138,
-          "value_dkk": 31134.52,
+          "value_dkk": 30806.77,
           "quote_date": "2026-12-15"
         }
       ],
       "new_signals": [
         {
-          "ticker": "META",
+          "ticker": "7203.T",
           "action": "BUY",
           "reason": "ENTRY_SIGNAL",
-          "signal_market_date": "2026-12-15"
+          "signal_market_date": "2026-12-14"
         }
       ],
       "hold_signals": [
@@ -559,6 +566,13 @@
           "reason": "ENTRY_SIGNAL",
           "signal_market_date": "2026-12-15",
           "created_utc": "2026-12-15T16:52:46.305196+00:00"
+        },
+        {
+          "ticker": "7203.T",
+          "action": "BUY",
+          "reason": "ENTRY_SIGNAL",
+          "signal_market_date": "2026-12-14",
+          "created_utc": "2026-12-15T20:31:34.178003+00:00"
         }
       ],
       "recent_paper_fills": [
@@ -828,7 +842,7 @@
         },
         {
           "market_date": "2026-12-15",
-          "equity_dkk": 281743.67
+          "equity_dkk": 281045.0
         }
       ],
       "stale_holdings": []
