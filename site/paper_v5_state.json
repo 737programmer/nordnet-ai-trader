@@ -14,13 +14,13 @@
         "NESN.SW": {
           "shares": 42.49262973943815,
           "peak_close": 88.73999786376953,
-          "last_price_dkk": 698.0070676215594,
+          "last_price_dkk": 697.9267644057309,
           "last_quote_date": "2026-12-16"
         },
         "NOVN.SW": {
           "shares": 27.417637649133724,
           "peak_close": 135.75999450683594,
-          "last_price_dkk": 1038.0988433309772,
+          "last_price_dkk": 1036.011327239875,
           "last_quote_date": "2026-12-16"
         },
         "V": {
@@ -44,7 +44,7 @@
         "MAERSK-B.CO": {
           "shares": 1.500851427769384,
           "peak_close": 21830.0,
-          "last_price_dkk": 20080.0,
+          "last_price_dkk": 20130.0,
           "last_quote_date": "2026-12-16"
         },
         "AMZN": {
@@ -359,7 +359,7 @@
         },
         {
           "market_date": "2026-12-16",
-          "equity_dkk": 280676.88
+          "equity_dkk": 280691.27
         }
       ],
       "migration_reference_utc": "2026-11-08T21:29:33.698249+00:00",
@@ -391,13 +391,13 @@
         "NESN.SW": {
           "shares": 42.49262973943815,
           "peak_close": 88.73999786376953,
-          "last_price_dkk": 698.0070676215594,
+          "last_price_dkk": 697.9267644057309,
           "last_quote_date": "2026-12-16"
         },
         "NOVN.SW": {
           "shares": 27.417637649133724,
           "peak_close": 135.75999450683594,
-          "last_price_dkk": 1038.0988433309772,
+          "last_price_dkk": 1036.011327239875,
           "last_quote_date": "2026-12-16"
         },
         "V": {
@@ -421,7 +421,7 @@
         "MAERSK-B.CO": {
           "shares": 1.500851427769384,
           "peak_close": 21830.0,
-          "last_price_dkk": 20080.0,
+          "last_price_dkk": 20130.0,
           "last_quote_date": "2026-12-16"
         },
         "AMZN": {
@@ -736,7 +736,7 @@
         },
         {
           "market_date": "2026-12-16",
-          "equity_dkk": 280676.88
+          "equity_dkk": 280691.27
         }
       ],
       "migration_reference_utc": "2026-11-08T21:29:33.698249+00:00",

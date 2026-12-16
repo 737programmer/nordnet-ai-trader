@@ -1,6 +1,6 @@
 {
   "version": "5.1",
-  "generated_utc": "2026-12-16T10:14:15.295735+00:00",
+  "generated_utc": "2026-12-16T12:37:22.235356+00:00",
   "currency": "DKK",
   "simulation_only": true,
   "execution": "Signals from latest observed close; paper fills at later observed close, never broker orders",
@@ -41,7 +41,7 @@
   "strategies": {
     "stop20": {
       "name": "20% trailing stop",
-      "equity_dkk": 280676.88,
+      "equity_dkk": 280691.27,
       "return_pct": -6.44,
       "cash_dkk": 0.0,
       "holdings": [
@@ -78,19 +78,19 @@
         {
           "ticker": "MAERSK-B.CO",
           "shares": 1.500851,
-          "value_dkk": 30137.1,
+          "value_dkk": 30212.14,
           "quote_date": "2026-12-16"
         },
         {
           "ticker": "NESN.SW",
           "shares": 42.49263,
-          "value_dkk": 29660.16,
+          "value_dkk": 29656.74,
           "quote_date": "2026-12-16"
         },
         {
           "ticker": "NOVN.SW",
           "shares": 27.417638,
-          "value_dkk": 28462.22,
+          "value_dkk": 28404.98,
           "quote_date": "2026-12-16"
         },
         {
@@ -442,14 +442,14 @@
         },
         {
           "market_date": "2026-12-16",
-          "equity_dkk": 280676.88
+          "equity_dkk": 280691.27
         }
       ],
       "stale_holdings": []
     },
     "no_stop": {
       "name": "Ingen trailing stop",
-      "equity_dkk": 280676.88,
+      "equity_dkk": 280691.27,
       "return_pct": -6.44,
       "cash_dkk": 0.0,
       "holdings": [
@@ -486,19 +486,19 @@
         {
           "ticker": "MAERSK-B.CO",
           "shares": 1.500851,
-          "value_dkk": 30137.1,
+          "value_dkk": 30212.14,
           "quote_date": "2026-12-16"
         },
         {
           "ticker": "NESN.SW",
           "shares": 42.49263,
-          "value_dkk": 29660.16,
+          "value_dkk": 29656.74,
           "quote_date": "2026-12-16"
         },
         {
           "ticker": "NOVN.SW",
           "shares": 27.417638,
-          "value_dkk": 28462.22,
+          "value_dkk": 28404.98,
           "quote_date": "2026-12-16"
         },
         {
@@ -850,7 +850,7 @@
         },
         {
           "market_date": "2026-12-16",
-          "equity_dkk": 280676.88
+          "equity_dkk": 280691.27
         }
       ],
       "stale_holdings": []
