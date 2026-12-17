@@ -1,6 +1,6 @@
 {
   "version": "5.1",
-  "generated_utc": "2026-12-17T03:20:56.691357+00:00",
+  "generated_utc": "2026-12-17T07:28:32.531126+00:00",
   "currency": "DKK",
   "simulation_only": true,
   "execution": "Signals from latest observed close; paper fills at later observed close, never broker orders",
@@ -41,20 +41,20 @@
   "strategies": {
     "stop20": {
       "name": "20% trailing stop",
-      "equity_dkk": 278448.67,
-      "return_pct": -7.18,
+      "equity_dkk": 278516.34,
+      "return_pct": -7.16,
       "cash_dkk": 0.0,
       "holdings": [
         {
           "ticker": "6758.T",
           "shares": 164.260891,
-          "value_dkk": 28444.04,
+          "value_dkk": 28606.25,
           "quote_date": "2026-12-17"
         },
         {
           "ticker": "7203.T",
           "shares": 169.383192,
-          "value_dkk": 23898.28,
+          "value_dkk": 23803.74,
           "quote_date": "2026-12-17"
         },
         {
@@ -438,27 +438,27 @@
         },
         {
           "market_date": "2026-12-17",
-          "equity_dkk": 278448.67
+          "equity_dkk": 278516.34
         }
       ],
       "stale_holdings": []
     },
     "no_stop": {
       "name": "Ingen trailing stop",
-      "equity_dkk": 278448.67,
-      "return_pct": -7.18,
+      "equity_dkk": 278516.34,
+      "return_pct": -7.16,
       "cash_dkk": 0.0,
       "holdings": [
         {
           "ticker": "6758.T",
           "shares": 164.260891,
-          "value_dkk": 28444.04,
+          "value_dkk": 28606.25,
           "quote_date": "2026-12-17"
         },
         {
           "ticker": "7203.T",
           "shares": 169.383192,
-          "value_dkk": 23898.28,
+          "value_dkk": 23803.74,
           "quote_date": "2026-12-17"
         },
         {
@@ -842,7 +842,7 @@
         },
         {
           "market_date": "2026-12-17",
-          "equity_dkk": 278448.67
+          "equity_dkk": 278516.34
         }
       ],
       "stale_holdings": []
