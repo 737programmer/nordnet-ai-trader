@@ -1,6 +1,6 @@
 {
   "version": "5.1",
-  "generated_utc": "2026-12-18T02:30:35.235793+00:00",
+  "generated_utc": "2026-12-18T06:52:44.470585+00:00",
   "currency": "DKK",
   "simulation_only": true,
   "execution": "Signals from latest observed close; paper fills at later observed close, never broker orders",
@@ -12,7 +12,7 @@
     "NVDA": "2026-12-17",
     "AMZN": "2026-12-17",
     "GOOGL": "2026-12-17",
-    "META": "2026-12-16",
+    "META": "2026-12-17",
     "JPM": "2026-12-17",
     "V": "2026-12-17",
     "COST": "2026-12-17",
@@ -41,20 +41,20 @@
   "strategies": {
     "stop20": {
       "name": "20% trailing stop",
-      "equity_dkk": 280293.55,
-      "return_pct": -6.57,
+      "equity_dkk": 280048.53,
+      "return_pct": -6.65,
       "cash_dkk": 0.0,
       "holdings": [
         {
           "ticker": "6758.T",
           "shares": 164.260891,
-          "value_dkk": 29332.68,
+          "value_dkk": 28977.91,
           "quote_date": "2026-12-18"
         },
         {
           "ticker": "7203.T",
           "shares": 169.383192,
-          "value_dkk": 24137.92,
+          "value_dkk": 24247.67,
           "quote_date": "2026-12-18"
         },
         {
@@ -442,27 +442,27 @@
         },
         {
           "market_date": "2026-12-18",
-          "equity_dkk": 280293.55
+          "equity_dkk": 280048.53
         }
       ],
       "stale_holdings": []
     },
     "no_stop": {
       "name": "Ingen trailing stop",
-      "equity_dkk": 280293.55,
-      "return_pct": -6.57,
+      "equity_dkk": 280048.53,
+      "return_pct": -6.65,
       "cash_dkk": 0.0,
       "holdings": [
         {
           "ticker": "6758.T",
           "shares": 164.260891,
-          "value_dkk": 29332.68,
+          "value_dkk": 28977.91,
           "quote_date": "2026-12-18"
         },
         {
           "ticker": "7203.T",
           "shares": 169.383192,
-          "value_dkk": 24137.92,
+          "value_dkk": 24247.67,
           "quote_date": "2026-12-18"
         },
         {
@@ -850,7 +850,7 @@
         },
         {
           "market_date": "2026-12-18",
-          "equity_dkk": 280293.55
+          "equity_dkk": 280048.53
         }
       ],
       "stale_holdings": []
