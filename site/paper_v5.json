@@ -1,6 +1,6 @@
 {
   "version": "5.1",
-  "generated_utc": "2026-12-18T06:52:44.470585+00:00",
+  "generated_utc": "2026-12-19T02:21:24.798328+00:00",
   "currency": "DKK",
   "simulation_only": true,
   "execution": "Signals from latest observed close; paper fills at later observed close, never broker orders",
@@ -20,13 +20,13 @@
     "NVO": "2026-12-17",
     "ASML": "2026-12-17",
     "SAP": "2026-12-17",
-    "SIE.DE": "2026-12-16",
-    "AIR.PA": "2026-12-16",
-    "MC.PA": "2026-12-16",
-    "NOVO-B.CO": "2026-12-16",
-    "DSV.CO": "2026-12-16",
-    "MAERSK-B.CO": "2026-12-16",
-    "ORSTED.CO": "2026-12-16",
+    "SIE.DE": "2026-12-17",
+    "AIR.PA": "2026-12-17",
+    "MC.PA": "2026-12-17",
+    "NOVO-B.CO": "2026-12-17",
+    "DSV.CO": "2026-12-17",
+    "MAERSK-B.CO": "2026-12-17",
+    "ORSTED.CO": "2026-12-17",
     "NESN.SW": "2026-12-17",
     "NOVN.SW": "2026-12-17",
     "7203.T": "2026-12-18",
@@ -35,14 +35,14 @@
     "005930.KS": "2026-12-18",
     "000660.KS": "2026-12-18",
     "BHP.AX": "2026-12-18",
-    "RIO.L": "2026-12-16",
+    "RIO.L": "2026-12-17",
     "TSM": "2026-12-17"
   },
   "strategies": {
     "stop20": {
       "name": "20% trailing stop",
-      "equity_dkk": 280048.53,
-      "return_pct": -6.65,
+      "equity_dkk": 281339.26,
+      "return_pct": -6.22,
       "cash_dkk": 0.0,
       "holdings": [
         {
@@ -78,8 +78,8 @@
         {
           "ticker": "MAERSK-B.CO",
           "shares": 1.500851,
-          "value_dkk": 30227.15,
-          "quote_date": "2026-12-16"
+          "value_dkk": 31517.88,
+          "quote_date": "2026-12-17"
         },
         {
           "ticker": "NESN.SW",
@@ -141,7 +141,7 @@
         {
           "ticker": "MAERSK-B.CO",
           "action": "HOLD",
-          "signal_market_date": "2026-12-16"
+          "signal_market_date": "2026-12-17"
         },
         {
           "ticker": "AMZN",
@@ -442,15 +442,15 @@
         },
         {
           "market_date": "2026-12-18",
-          "equity_dkk": 280048.53
+          "equity_dkk": 281339.26
         }
       ],
       "stale_holdings": []
     },
     "no_stop": {
       "name": "Ingen trailing stop",
-      "equity_dkk": 280048.53,
-      "return_pct": -6.65,
+      "equity_dkk": 281339.26,
+      "return_pct": -6.22,
       "cash_dkk": 0.0,
       "holdings": [
         {
@@ -486,8 +486,8 @@
         {
           "ticker": "MAERSK-B.CO",
           "shares": 1.500851,
-          "value_dkk": 30227.15,
-          "quote_date": "2026-12-16"
+          "value_dkk": 31517.88,
+          "quote_date": "2026-12-17"
         },
         {
           "ticker": "NESN.SW",
@@ -549,7 +549,7 @@
         {
           "ticker": "MAERSK-B.CO",
           "action": "HOLD",
-          "signal_market_date": "2026-12-16"
+          "signal_market_date": "2026-12-17"
         },
         {
           "ticker": "AMZN",
@@ -850,7 +850,7 @@
         },
         {
           "market_date": "2026-12-18",
-          "equity_dkk": 280048.53
+          "equity_dkk": 281339.26
         }
       ],
       "stale_holdings": []

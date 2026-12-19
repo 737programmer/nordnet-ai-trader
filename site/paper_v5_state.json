@@ -44,8 +44,8 @@
         "MAERSK-B.CO": {
           "shares": 1.500851427769384,
           "peak_close": 21830.0,
-          "last_price_dkk": 20140.0,
-          "last_quote_date": "2026-12-16"
+          "last_price_dkk": 21000.0,
+          "last_quote_date": "2026-12-17"
         },
         "AMZN": {
           "shares": 16.669512381881248,
@@ -359,7 +359,7 @@
         },
         {
           "market_date": "2026-12-18",
-          "equity_dkk": 280048.53
+          "equity_dkk": 281339.26
         }
       ],
       "migration_reference_utc": "2026-11-08T21:29:33.698249+00:00",
@@ -371,7 +371,7 @@
         "SAP": "2026-12-17",
         "AAPL": "2026-12-17",
         "MSFT": "2026-12-11",
-        "MAERSK-B.CO": "2026-12-16",
+        "MAERSK-B.CO": "2026-12-17",
         "META": "2026-12-15",
         "UNH": "2026-11-18",
         "AMZN": "2026-12-17",
@@ -421,8 +421,8 @@
         "MAERSK-B.CO": {
           "shares": 1.500851427769384,
           "peak_close": 21830.0,
-          "last_price_dkk": 20140.0,
-          "last_quote_date": "2026-12-16"
+          "last_price_dkk": 21000.0,
+          "last_quote_date": "2026-12-17"
         },
         "AMZN": {
           "shares": 16.669512381881248,
@@ -736,7 +736,7 @@
         },
         {
           "market_date": "2026-12-18",
-          "equity_dkk": 280048.53
+          "equity_dkk": 281339.26
         }
       ],
       "migration_reference_utc": "2026-11-08T21:29:33.698249+00:00",
@@ -748,7 +748,7 @@
         "SAP": "2026-12-17",
         "AAPL": "2026-12-17",
         "MSFT": "2026-12-11",
-        "MAERSK-B.CO": "2026-12-16",
+        "MAERSK-B.CO": "2026-12-17",
         "META": "2026-12-15",
         "UNH": "2026-11-18",
         "AMZN": "2026-12-17",
