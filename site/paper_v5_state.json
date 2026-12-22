@@ -8,7 +8,7 @@
         "6758.T": {
           "shares": 164.26089074800768,
           "peak_close": 4509.0,
-          "last_price_dkk": 183.6025191816587,
+          "last_price_dkk": 184.29503221959047,
           "last_quote_date": "2026-12-22"
         },
         "NESN.SW": {
@@ -62,7 +62,7 @@
         "7203.T": {
           "shares": 169.38319166018616,
           "peak_close": 3579.0,
-          "last_price_dkk": 154.90651017236127,
+          "last_price_dkk": 154.64681778313684,
           "last_quote_date": "2026-12-22"
         }
       },
@@ -363,7 +363,7 @@
         },
         {
           "market_date": "2026-12-22",
-          "equity_dkk": 289283.9
+          "equity_dkk": 289353.66
         }
       ],
       "migration_reference_utc": "2026-11-08T21:29:33.698249+00:00",
@@ -389,7 +389,7 @@
         "6758.T": {
           "shares": 164.26089074800768,
           "peak_close": 4509.0,
-          "last_price_dkk": 183.6025191816587,
+          "last_price_dkk": 184.29503221959047,
           "last_quote_date": "2026-12-22"
         },
         "NESN.SW": {
@@ -443,7 +443,7 @@
         "7203.T": {
           "shares": 169.38319166018616,
           "peak_close": 3579.0,
-          "last_price_dkk": 154.90651017236127,
+          "last_price_dkk": 154.64681778313684,
           "last_quote_date": "2026-12-22"
         }
       },
@@ -744,7 +744,7 @@
         },
         {
           "market_date": "2026-12-22",
-          "equity_dkk": 289283.9
+          "equity_dkk": 289353.66
         }
       ],
       "migration_reference_utc": "2026-11-08T21:29:33.698249+00:00",
