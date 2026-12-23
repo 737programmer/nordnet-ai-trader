@@ -1,6 +1,6 @@
 {
   "version": "5.1",
-  "generated_utc": "2026-12-22T07:40:50.486961+00:00",
+  "generated_utc": "2026-12-23T03:25:08.923789+00:00",
   "currency": "DKK",
   "simulation_only": true,
   "execution": "Signals from latest observed close; paper fills at later observed close, never broker orders",
@@ -20,42 +20,42 @@
     "NVO": "2026-12-21",
     "ASML": "2026-12-21",
     "SAP": "2026-12-21",
-    "SIE.DE": "2026-12-18",
-    "AIR.PA": "2026-12-18",
-    "MC.PA": "2026-12-18",
-    "NOVO-B.CO": "2026-12-18",
-    "DSV.CO": "2026-12-18",
-    "MAERSK-B.CO": "2026-12-18",
-    "ORSTED.CO": "2026-12-18",
-    "NESN.SW": "2026-12-18",
+    "SIE.DE": "2026-12-21",
+    "AIR.PA": "2026-12-21",
+    "MC.PA": "2026-12-21",
+    "NOVO-B.CO": "2026-12-21",
+    "DSV.CO": "2026-12-21",
+    "MAERSK-B.CO": "2026-12-21",
+    "ORSTED.CO": "2026-12-21",
+    "NESN.SW": "2026-12-22",
     "NOVN.SW": "2026-12-21",
-    "7203.T": "2026-12-22",
-    "6758.T": "2026-12-22",
-    "9984.T": "2026-12-22",
-    "005930.KS": "2026-12-22",
-    "000660.KS": "2026-12-22",
-    "BHP.AX": "2026-12-22",
-    "RIO.L": "2026-12-18",
+    "7203.T": "2026-12-23",
+    "6758.T": "2026-12-23",
+    "9984.T": "2026-12-23",
+    "005930.KS": "2026-12-23",
+    "000660.KS": "2026-12-23",
+    "BHP.AX": "2026-12-23",
+    "RIO.L": "2026-12-21",
     "TSM": "2026-12-21"
   },
   "strategies": {
     "stop20": {
       "name": "20% trailing stop",
-      "equity_dkk": 289353.66,
-      "return_pct": -3.55,
+      "equity_dkk": 289825.35,
+      "return_pct": -3.39,
       "cash_dkk": 0.0,
       "holdings": [
         {
           "ticker": "6758.T",
           "shares": 164.260891,
-          "value_dkk": 30272.47,
-          "quote_date": "2026-12-22"
+          "value_dkk": 29994.23,
+          "quote_date": "2026-12-23"
         },
         {
           "ticker": "7203.T",
           "shares": 169.383192,
-          "value_dkk": 26194.57,
-          "quote_date": "2026-12-22"
+          "value_dkk": 26226.87,
+          "quote_date": "2026-12-23"
         },
         {
           "ticker": "AAPL",
@@ -78,14 +78,14 @@
         {
           "ticker": "MAERSK-B.CO",
           "shares": 1.500851,
-          "value_dkk": 32028.17,
-          "quote_date": "2026-12-18"
+          "value_dkk": 32343.35,
+          "quote_date": "2026-12-21"
         },
         {
           "ticker": "NESN.SW",
           "shares": 42.49263,
-          "value_dkk": 29020.84,
-          "quote_date": "2026-12-18"
+          "value_dkk": 29423.3,
+          "quote_date": "2026-12-22"
         },
         {
           "ticker": "NOVN.SW",
@@ -111,12 +111,12 @@
         {
           "ticker": "6758.T",
           "action": "HOLD",
-          "signal_market_date": "2026-12-22"
+          "signal_market_date": "2026-12-23"
         },
         {
           "ticker": "NESN.SW",
           "action": "HOLD",
-          "signal_market_date": "2026-12-18"
+          "signal_market_date": "2026-12-22"
         },
         {
           "ticker": "NOVN.SW",
@@ -141,7 +141,7 @@
         {
           "ticker": "MAERSK-B.CO",
           "action": "HOLD",
-          "signal_market_date": "2026-12-18"
+          "signal_market_date": "2026-12-21"
         },
         {
           "ticker": "AMZN",
@@ -156,7 +156,7 @@
         {
           "ticker": "7203.T",
           "action": "HOLD",
-          "signal_market_date": "2026-12-22"
+          "signal_market_date": "2026-12-23"
         }
       ],
       "pending": [],
@@ -447,27 +447,31 @@
         {
           "market_date": "2026-12-22",
           "equity_dkk": 289353.66
+        },
+        {
+          "market_date": "2026-12-23",
+          "equity_dkk": 289825.35
         }
       ],
       "stale_holdings": []
     },
     "no_stop": {
       "name": "Ingen trailing stop",
-      "equity_dkk": 289353.66,
-      "return_pct": -3.55,
+      "equity_dkk": 289825.35,
+      "return_pct": -3.39,
       "cash_dkk": 0.0,
       "holdings": [
         {
           "ticker": "6758.T",
           "shares": 164.260891,
-          "value_dkk": 30272.47,
-          "quote_date": "2026-12-22"
+          "value_dkk": 29994.23,
+          "quote_date": "2026-12-23"
         },
         {
           "ticker": "7203.T",
           "shares": 169.383192,
-          "value_dkk": 26194.57,
-          "quote_date": "2026-12-22"
+          "value_dkk": 26226.87,
+          "quote_date": "2026-12-23"
         },
         {
           "ticker": "AAPL",
@@ -490,14 +494,14 @@
         {
           "ticker": "MAERSK-B.CO",
           "shares": 1.500851,
-          "value_dkk": 32028.17,
-          "quote_date": "2026-12-18"
+          "value_dkk": 32343.35,
+          "quote_date": "2026-12-21"
         },
         {
           "ticker": "NESN.SW",
           "shares": 42.49263,
-          "value_dkk": 29020.84,
-          "quote_date": "2026-12-18"
+          "value_dkk": 29423.3,
+          "quote_date": "2026-12-22"
         },
         {
           "ticker": "NOVN.SW",
@@ -523,12 +527,12 @@
         {
           "ticker": "6758.T",
           "action": "HOLD",
-          "signal_market_date": "2026-12-22"
+          "signal_market_date": "2026-12-23"
         },
         {
           "ticker": "NESN.SW",
           "action": "HOLD",
-          "signal_market_date": "2026-12-18"
+          "signal_market_date": "2026-12-22"
         },
         {
           "ticker": "NOVN.SW",
@@ -553,7 +557,7 @@
         {
           "ticker": "MAERSK-B.CO",
           "action": "HOLD",
-          "signal_market_date": "2026-12-18"
+          "signal_market_date": "2026-12-21"
         },
         {
           "ticker": "AMZN",
@@ -568,7 +572,7 @@
         {
           "ticker": "7203.T",
           "action": "HOLD",
-          "signal_market_date": "2026-12-22"
+          "signal_market_date": "2026-12-23"
         }
       ],
       "pending": [],
@@ -859,6 +863,10 @@
         {
           "market_date": "2026-12-22",
           "equity_dkk": 289353.66
+        },
+        {
+          "market_date": "2026-12-23",
+          "equity_dkk": 289825.35
         }
       ],
       "stale_holdings": []
