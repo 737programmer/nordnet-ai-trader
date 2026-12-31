@@ -20,44 +20,44 @@
         "NOVN.SW": {
           "shares": 27.417637649133724,
           "peak_close": 135.75999450683594,
-          "last_price_dkk": 1058.8215840365322,
-          "last_quote_date": "2026-12-29"
+          "last_price_dkk": 1060.2172204773005,
+          "last_quote_date": "2026-12-30"
         },
         "V": {
           "shares": 10.628137876881553,
           "peak_close": 447.4100036621094,
-          "last_price_dkk": 3122.0184193005553,
-          "last_quote_date": "2026-12-29"
+          "last_price_dkk": 3102.9220689535723,
+          "last_quote_date": "2026-12-30"
         },
         "SAP": {
           "shares": 18.894269247229193,
           "peak_close": 237.4199981689453,
-          "last_price_dkk": 1442.5598680209514,
-          "last_quote_date": "2026-12-29"
+          "last_price_dkk": 1447.297356605559,
+          "last_quote_date": "2026-12-30"
         },
         "AAPL": {
           "shares": 12.789016405895557,
           "peak_close": 358.5400085449219,
-          "last_price_dkk": 2399.0267649545276,
-          "last_quote_date": "2026-12-29"
+          "last_price_dkk": 2380.7440905570547,
+          "last_quote_date": "2026-12-30"
         },
         "MAERSK-B.CO": {
           "shares": 1.500851427769384,
           "peak_close": 22680.0,
-          "last_price_dkk": 22680.0,
-          "last_quote_date": "2026-12-30"
+          "last_price_dkk": 22460.0,
+          "last_quote_date": "2026-12-29"
         },
         "AMZN": {
           "shares": 16.669512381881248,
           "peak_close": 274.2099914550781,
-          "last_price_dkk": 1914.1215247081127,
-          "last_quote_date": "2026-12-29"
+          "last_price_dkk": 1903.5868108272698,
+          "last_quote_date": "2026-12-30"
         },
         "COST": {
           "shares": 3.278883981200819,
           "peak_close": 1105.0400390625,
-          "last_price_dkk": 7383.119964018348,
-          "last_quote_date": "2026-12-29"
+          "last_price_dkk": 7379.549853682693,
+          "last_quote_date": "2026-12-30"
         },
         "7203.T": {
           "shares": 169.38319166018616,
@@ -384,23 +384,27 @@
         {
           "market_date": "2026-12-30",
           "equity_dkk": 296893.95
+        },
+        {
+          "market_date": "2026-12-31",
+          "equity_dkk": 296067.45
         }
       ],
       "migration_reference_utc": "2026-11-08T21:29:33.698249+00:00",
       "last_signal_dates": {
         "6758.T": "2026-12-30",
         "NESN.SW": "2026-12-29",
-        "NOVN.SW": "2026-12-29",
-        "V": "2026-12-29",
-        "SAP": "2026-12-29",
-        "AAPL": "2026-12-29",
+        "NOVN.SW": "2026-12-30",
+        "V": "2026-12-30",
+        "SAP": "2026-12-30",
+        "AAPL": "2026-12-30",
         "MSFT": "2026-12-11",
-        "MAERSK-B.CO": "2026-12-30",
+        "MAERSK-B.CO": "2026-12-29",
         "META": "2026-12-15",
         "UNH": "2026-11-18",
-        "AMZN": "2026-12-29",
+        "AMZN": "2026-12-30",
         "7203.T": "2026-12-30",
-        "COST": "2026-12-29"
+        "COST": "2026-12-30"
       }
     },
     "no_stop": {
@@ -421,44 +425,44 @@
         "NOVN.SW": {
           "shares": 27.417637649133724,
           "peak_close": 135.75999450683594,
-          "last_price_dkk": 1058.8215840365322,
-          "last_quote_date": "2026-12-29"
+          "last_price_dkk": 1060.2172204773005,
+          "last_quote_date": "2026-12-30"
         },
         "V": {
           "shares": 10.628137876881553,
           "peak_close": 447.4100036621094,
-          "last_price_dkk": 3122.0184193005553,
-          "last_quote_date": "2026-12-29"
+          "last_price_dkk": 3102.9220689535723,
+          "last_quote_date": "2026-12-30"
         },
         "SAP": {
           "shares": 18.894269247229193,
           "peak_close": 237.4199981689453,
-          "last_price_dkk": 1442.5598680209514,
-          "last_quote_date": "2026-12-29"
+          "last_price_dkk": 1447.297356605559,
+          "last_quote_date": "2026-12-30"
         },
         "AAPL": {
           "shares": 12.789016405895557,
           "peak_close": 358.5400085449219,
-          "last_price_dkk": 2399.0267649545276,
-          "last_quote_date": "2026-12-29"
+          "last_price_dkk": 2380.7440905570547,
+          "last_quote_date": "2026-12-30"
         },
         "MAERSK-B.CO": {
           "shares": 1.500851427769384,
           "peak_close": 22680.0,
-          "last_price_dkk": 22680.0,
-          "last_quote_date": "2026-12-30"
+          "last_price_dkk": 22460.0,
+          "last_quote_date": "2026-12-29"
         },
         "AMZN": {
           "shares": 16.669512381881248,
           "peak_close": 274.2099914550781,
-          "last_price_dkk": 1914.1215247081127,
-          "last_quote_date": "2026-12-29"
+          "last_price_dkk": 1903.5868108272698,
+          "last_quote_date": "2026-12-30"
         },
         "COST": {
           "shares": 3.278883981200819,
           "peak_close": 1105.0400390625,
-          "last_price_dkk": 7383.119964018348,
-          "last_quote_date": "2026-12-29"
+          "last_price_dkk": 7379.549853682693,
+          "last_quote_date": "2026-12-30"
         },
         "7203.T": {
           "shares": 169.38319166018616,
@@ -785,23 +789,27 @@
         {
           "market_date": "2026-12-30",
           "equity_dkk": 296893.95
+        },
+        {
+          "market_date": "2026-12-31",
+          "equity_dkk": 296067.45
         }
       ],
       "migration_reference_utc": "2026-11-08T21:29:33.698249+00:00",
       "last_signal_dates": {
         "6758.T": "2026-12-30",
         "NESN.SW": "2026-12-29",
-        "NOVN.SW": "2026-12-29",
-        "V": "2026-12-29",
-        "SAP": "2026-12-29",
-        "AAPL": "2026-12-29",
+        "NOVN.SW": "2026-12-30",
+        "V": "2026-12-30",
+        "SAP": "2026-12-30",
+        "AAPL": "2026-12-30",
         "MSFT": "2026-12-11",
-        "MAERSK-B.CO": "2026-12-30",
+        "MAERSK-B.CO": "2026-12-29",
         "META": "2026-12-15",
         "UNH": "2026-11-18",
-        "AMZN": "2026-12-29",
+        "AMZN": "2026-12-30",
         "7203.T": "2026-12-30",
-        "COST": "2026-12-29"
+        "COST": "2026-12-30"
       }
     }
   }
