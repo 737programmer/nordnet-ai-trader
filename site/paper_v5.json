@@ -1,6 +1,6 @@
 {
   "version": "5.1",
-  "generated_utc": "2027-01-01T03:51:53.766904+00:00",
+  "generated_utc": "2027-01-01T08:38:03.754312+00:00",
   "currency": "DKK",
   "simulation_only": true,
   "execution": "Signals from latest observed close; paper fills at later observed close, never broker orders",
@@ -21,8 +21,8 @@
     "ASML": "2026-12-31",
     "SAP": "2026-12-31",
     "SIE.DE": "2026-12-30",
-    "AIR.PA": "2026-12-30",
-    "MC.PA": "2026-12-30",
+    "AIR.PA": "2026-12-31",
+    "MC.PA": "2026-12-31",
     "NOVO-B.CO": "2026-12-30",
     "DSV.CO": "2026-12-30",
     "MAERSK-B.CO": "2026-12-30",
@@ -35,7 +35,7 @@
     "005930.KS": "2026-12-30",
     "000660.KS": "2026-12-30",
     "BHP.AX": "2026-12-31",
-    "RIO.L": "2026-12-30",
+    "RIO.L": "2026-12-31",
     "TSM": "2026-12-31"
   },
   "strategies": {
