@@ -1,6 +1,6 @@
 {
   "version": "5.1",
-  "generated_utc": "2027-01-02T03:33:13.195977+00:00",
+  "generated_utc": "2027-01-02T07:57:47.578192+00:00",
   "currency": "DKK",
   "simulation_only": true,
   "execution": "Signals from latest observed close; paper fills at later observed close, never broker orders",
